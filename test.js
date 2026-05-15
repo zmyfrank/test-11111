@@ -1,3 +1,4 @@
-function test() {
-    console.log('This is a test function.');
+
+    function anotherTest() {
+    console.log('This is another test function.');
     }
